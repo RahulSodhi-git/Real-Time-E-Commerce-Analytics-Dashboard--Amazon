@@ -1,4 +1,10 @@
+<p align="center"><img src="assets/animated-commerce-pipeline.svg" alt="Animated Amazon analytics pipeline" width="100%"></p>
+
 # Real-Time E-Commerce Analytics Dashboard — Amazon
+
+<p align="center"><strong>Live product discovery transformed into interactive market analytics.</strong></p>
+
+<p align="center"><img alt="Playwright" src="https://img.shields.io/badge/Playwright-browser%20automation-2EAD33?logo=playwright&logoColor=white"> <img alt="Dash" src="https://img.shields.io/badge/Dash-live%20dashboard-008DE4?logo=plotly&logoColor=white"> <img alt="Python" src="https://img.shields.io/badge/Python-data%20pipeline-3776AB?logo=python&logoColor=white"></p>
 
 Scrapes live product listings from **Amazon** across multiple categories using
 **Playwright**, then serves the results in an interactive **Dash + Plotly**
